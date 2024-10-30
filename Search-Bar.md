@@ -1,0 +1,1 @@
+The **Search Bar** allows you to search for a location for your weather needs.
